@@ -100,16 +100,16 @@ fn parse_entries(input: TokenStream) -> Vec<_ParseEntry> {
                         if p.as_char() == ',' {
                             pos += 1;
                         } else {
-                            panic!(format!(
+                            panic!(
                                 "Syntax error - non-ident, or missing comma {:?} at {:?}",
                                 p, &e.ident
-                            ));
+                            );
                         }
                     }
-                    _ => panic!(format!(
+                    _ => panic!(
                         "Syntax error - non-ident, or missing comma at {}",
                         &tt
-                    )),
+                    ),
                 }
             }
             1 => {
@@ -121,16 +121,16 @@ fn parse_entries(input: TokenStream) -> Vec<_ParseEntry> {
                         if p.as_char() == ',' {
                             pos += 1;
                         } else {
-                            panic!(format!(
+                            panic!(
                                 "Syntax error - non-ident, or missing comma {:?} at {:?}",
                                 p, &e.ident
-                            ));
+                            );
                         }
                     }
-                    _ => panic!(format!(
+                    _ => panic!(
                         "Syntax error - non-ident, or missing comma at {}",
                         &tt
-                    )),
+                    ),
                 }
             }
             2 => {
@@ -159,13 +159,13 @@ fn parse_entries(input: TokenStream) -> Vec<_ParseEntry> {
                         if p.as_char() == ',' {
                             pos += 1;
                         } else if p.as_char() != ':' {
-                            panic!(format!("Missing comma: {:?} at {:?}", p, &e.ident));
+                            panic!("Missing comma: {:?} at {:?}", p, &e.ident);
                         }
                     }
-                    _ => panic!(format!(
+                    _ => panic!(
                         "Syntax error - non-ident, or missing comma at {}",
                         &tt
-                    )),
+                    ),
                 }
             }
             3 => {
@@ -177,13 +177,13 @@ fn parse_entries(input: TokenStream) -> Vec<_ParseEntry> {
                         if p.as_char() == ',' {
                             pos += 1;
                         } else {
-                            panic!(format!("Missing comma: {:?} at {:?}", p, &e.ident));
+                            panic!("Missing comma: {:?} at {:?}", p, &e.ident);
                         }
                     }
-                    _ => panic!(format!(
+                    _ => panic!(
                         "Syntax error - non-ident, or missing comma at {}",
                         &tt
-                    )),
+                    ),
                 }
             }
             4 => {
@@ -195,13 +195,13 @@ fn parse_entries(input: TokenStream) -> Vec<_ParseEntry> {
                         if p.as_char() == ',' {
                             pos += 1;
                         } else {
-                            panic!(format!("Missing comma: {:?} at {:?}", p, &e.ident));
+                            panic!("Missing comma: {:?} at {:?}", p, &e.ident);
                         }
                     }
-                    _ => panic!(format!(
+                    _ => panic!(
                         "Syntax error non-literal or missing comma: at {}",
                         &tt
-                    )),
+                    ),
                 }
             }
             5 => {
@@ -218,13 +218,13 @@ fn parse_entries(input: TokenStream) -> Vec<_ParseEntry> {
                                 ..Default::default()
                             };
                         } else {
-                            panic!(format!("Missing semi-colon: {:?} at {:?}", p, &e.ident));
+                            panic!("Missing semi-colon: {:?} at {:?}", p, &e.ident);
                         }
                     }
-                    _ => panic!(format!(
+                    _ => panic!(
                         "Syntax error non-literal or missing semi-colon: at {:?}",
                         &e.ident
-                    )),
+                    ),
                 }
             }
             _ => {
